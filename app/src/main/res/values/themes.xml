@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Chomu" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/chomu_bg</item>
+        <item name="android:statusBarColor">@color/chomu_bg</item>
+        <item name="android:navigationBarColor">@color/chomu_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

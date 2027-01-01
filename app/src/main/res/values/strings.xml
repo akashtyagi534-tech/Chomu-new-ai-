@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CHOMU</string>
+    <string name="accessibility_service_label">CHOMU Screen Control</string>
+    <string name="accessibility_service_description">Lets CHOMU read the screen, tap visible controls, type text and scroll when you ask. Sensitive actions like send, pay or delete always require your confirmation. You can turn this off anytime in Accessibility settings.</string>
+    <string name="notification_channel_voice">Voice call</string>
+    <string name="notification_channel_orb">Floating orb</string>
+    <string name="notification_channel_mcp">MCP bridge</string>
+</resources>
